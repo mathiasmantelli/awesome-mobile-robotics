@@ -583,3 +583,5 @@ My personal list of important content related to Mobile Robotics and AI. Feel fr
 * [Pixverse](https://pixverse.ai/) **| Create breath-taking videos with AI**
 * [Durable](https://pt-br.durable.co/) **| Create your own website**
 * [Seona](https://seona.usestyle.ai/) **| AI assistant, specially designed to help businesses like yours optimize their SEO**
+* [Entropy Robot](https://entropyrobot.com) **| French-language humanoid robot directory with configuration details, manufacturers and source links.**
+
