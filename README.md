@@ -584,4 +584,5 @@ My personal list of important content related to Mobile Robotics and AI. Feel fr
 * [Durable](https://pt-br.durable.co/) **| Create your own website**
 * [Seona](https://seona.usestyle.ai/) **| AI assistant, specially designed to help businesses like yours optimize their SEO**
 * [LookForBot](https://lookforbot.com) **| Spanish-language humanoid robot directory with configuration details, manufacturers and source links.**
+* [Entropy Robot](https://entropyrobot.com) **| French-language humanoid robot directory with configuration details, manufacturers and source links.**
 
