@@ -516,6 +516,7 @@ My personal list of important content related to Mobile Robotics and AI. Feel fr
 * [Sereact GmbH](https://sereact.ai/) | AI powered robotics for warehouse automation
 * [RobotTraining.jobs](https://robottraining.jobs) | Job board for paid robot-training work (teleoperation, demonstration recording, robot fleet operations, AV and drone test operation), with openings from about 60 robotics employers re-checked daily and the pay each posts
 * [Autelica](https://autelica.com/) | Checks and measures real-world capture data for robot learning: per-second footage QA, calibrated cameras, metric 3D hands and bodies, and egocentric, multi-view and multi-drone datasets
+- [Joylink Robot](https://joylinkrobot.com/) - Manufacturer of commercial autonomous delivery, reception, and cleaning mobile robots.
 
 ## Laboratories and Research Groups
 * [Autonomous Vision Group (AVG)](http://www.cvlibs.net/index.php) **| University of Tübingen - Prof. Dr. Andreas Geiger**
