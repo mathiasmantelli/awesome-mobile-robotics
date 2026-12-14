@@ -219,6 +219,7 @@ My personal list of important content related to Mobile Robotics and AI. Feel fr
 * [humanoidrecord.com](https://humanoidrecord.com) **| A sourced record of humanoid robots: per robot whether it is claimed, independently demonstrated, or shipped to a named customer, every value with source and date. Open data, CC BY 4.0**
 * [Autelica three-drone sample](https://autelica.com/sample/) **| Eight seconds of a jog filmed by three moving drones with no markers or timecode: the three videos, per-frame camera poses, metric 3D body joints and foot contacts. CC BY 4.0**
 * [embodied.guide](https://embodied.guide) **| An independent catalogue of humanoids, quadrupeds, mobile manipulators, robot arms, hands and robot AI models. Every spec links to its primary source and check date**
+* [DTS Robotics Safety Index](https://digitaltwinsecurity.ai/robotics-safety-index/) **| An independent benchmark of publicly available robot controllers: seven published walking controllers for the Unitree G1, each given the same errand 900 times in MuJoCo, with the results files to download**
 
 ## Softwares and Libraries
 * [OpenCV 3.2.0 + Contrib](https://www.samontab.com/web/2017/06/installing-opencv-3-2-0-with-contrib-modules-in-ubuntu-16-04-lts/) | For Ubuntu 16.04 - Sebastian Montabone
@@ -518,6 +519,7 @@ My personal list of important content related to Mobile Robotics and AI. Feel fr
 * [RobotTraining.jobs](https://robottraining.jobs) | Job board for paid robot-training work (teleoperation, demonstration recording, robot fleet operations, AV and drone test operation), with openings from about 60 robotics employers re-checked daily and the pay each posts
 * [Autelica](https://autelica.com/) | Checks and measures real-world capture data for robot learning: per-second footage QA, calibrated cameras, metric 3D hands and bodies, and egocentric, multi-view and multi-drone datasets
 - [Joylink Robot](https://joylinkrobot.com/) - Manufacturer of commercial autonomous delivery, reception, and cleaning mobile robots.
+* [Digital Twin Security](https://digitaltwinsecurity.ai/) | A robotics safety testing company that stress tests and red teams robots and physical AI in simulation to find how they fail
 
 ## Laboratories and Research Groups
 * [Autonomous Vision Group (AVG)](http://www.cvlibs.net/index.php) **| University of Tübingen - Prof. Dr. Andreas Geiger**
