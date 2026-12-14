@@ -249,6 +249,7 @@ My personal list of important content related to Mobile Robotics and AI. Feel fr
 * [Bonnet](https://github.com/PRBonn/bonnet) | An Open-Source Training and Deployment Framework for Semantic Segmentation in Robotics
 * [Summit](https://github.com/AdaCompNUS/summit) | A Simulator for Urban Driving in Massive Mixed Traffic
 * [CyPhyHouse](https://cyphyhouse.github.io/) | A toolchain that aims to provide similar programming, debugging, and deployment benefits for distributed mobile robotic applications
+* [RoboFACTS](https://github.com/Lorite/robofacts) | Declarative experiments for robot trials in simulation and on hardware: it plans the missing trials, checks each trial before and after it runs, and counts only the trials that pass. ROS 2 backend, or plain Python without ROS
 * [Assistive Gym](https://github.com/Healthcare-Robotics/assistive-gym) | A physics-based simulation framework for physical human-robot interaction and robotic assistance
 * [Augmented LiDAR Simulator for Autonomous Driving](https://arxiv.org/abs/1811.07112) | A novel LiDAR simulator that augments real point cloud with synthetic obstacles (e.g., vehicles, pedestrians, and other movable objects)
 * [LIRS World Construction Tool (LIRS-WCT)](https://gitlab.com/LIRS_Projects/LIRS-WCT) | A new efficient tool for creating a realistic 3D virtual environment of Gazebo world from an arbitrary 2D image or 2D LRF data
