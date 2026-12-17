@@ -219,6 +219,7 @@ My personal list of important content related to Mobile Robotics and AI. Feel fr
 * [humanoidrecord.com](https://humanoidrecord.com) **| A sourced record of humanoid robots: per robot whether it is claimed, independently demonstrated, or shipped to a named customer, every value with source and date. Open data, CC BY 4.0**
 * [Autelica three-drone sample](https://autelica.com/sample/) **| Eight seconds of a jog filmed by three moving drones with no markers or timecode: the three videos, per-frame camera poses, metric 3D body joints and foot contacts. CC BY 4.0**
 * [embodied.guide](https://embodied.guide) **| An independent catalogue of humanoids, quadrupeds, mobile manipulators, robot arms, hands and robot AI models. Every spec links to its primary source and check date**
+* [RoadData.AI ROS 2 Sample Bag](https://huggingface.co/datasets/roaddata-ai/ros2-sample-delancey-essex) **| A real New York City drive as a ROS 2 (Robot Operating System 2) bag in MCAP: camera, inertial measurement unit (IMU), satellite position (GPS), odometry, transforms and detected road users as standard messages**
 * [DTS Robotics Safety Index](https://digitaltwinsecurity.ai/robotics-safety-index/) **| An independent benchmark of publicly available robot controllers: seven published walking controllers for the Unitree G1, each given the same errand 900 times in MuJoCo, with the results files to download**
 
 ## Softwares and Libraries
