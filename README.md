@@ -521,6 +521,7 @@ My personal list of important content related to Mobile Robotics and AI. Feel fr
 * [Autelica](https://autelica.com/) | Checks and measures real-world capture data for robot learning: per-second footage QA, calibrated cameras, metric 3D hands and bodies, and egocentric, multi-view and multi-drone datasets
 - [Joylink Robot](https://joylinkrobot.com/) - Manufacturer of commercial autonomous delivery, reception, and cleaning mobile robots.
 * [Digital Twin Security](https://digitaltwinsecurity.ai/) | A robotics safety testing company that stress tests and red teams robots and physical AI in simulation to find how they fail
+* [Jobs Every Hour: robotics jobs](https://jobseveryhour.com/roles/robotics/) | Open robotics and autonomy jobs read from employers' own careers pages, free and with no account
 
 ## Laboratories and Research Groups
 * [Autonomous Vision Group (AVG)](http://www.cvlibs.net/index.php) **| University of Tübingen - Prof. Dr. Andreas Geiger**
