@@ -223,6 +223,7 @@ My personal list of important content related to Mobile Robotics and AI. Feel fr
 * [DTS Robotics Safety Index](https://digitaltwinsecurity.ai/robotics-safety-index/) **| An independent benchmark of publicly available robot controllers: seven published walking controllers for the Unitree G1, each given the same errand 900 times in MuJoCo, with the results files to download**
 
 ## Softwares and Libraries
+* [Foxglove](https://foxglove.dev/) - Visualization and debugging platform for robotics data, including ROS bags and live topics
 * [OpenCV 3.2.0 + Contrib](https://www.samontab.com/web/2017/06/installing-opencv-3-2-0-with-contrib-modules-in-ubuntu-16-04-lts/) | For Ubuntu 16.04 - Sebastian Montabone
 * [OpenCV 3.4.0 + Contrib](https://www.pyimagesearch.com/2018/05/28/ubuntu-18-04-how-to-install-opencv/) | For Ubuntu 18.04 - pyimagesearch
 * [ORB-SLAM](https://github.com/raulmur/ORB_SLAM) | University of Zaragoza - Raúl Mur Artal
