@@ -409,6 +409,7 @@ My personal list of important content related to Mobile Robotics and AI. Feel fr
 * [Elastra](https://github.com/WhymustIhaveaname/elastra) | MuJoCo simulation of elastic surfaces such as mattresses and trampolines, for training robot policies
 * [EASI](https://github.com/RajChaudhary01/EASI) | GPU-native sliced inference for small object detection on high-resolution drone and robot camera frames
 * [Unitree Isaac Lab 3.0 Sim-to-Real Migrator](https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator) | Zero-dependency Python CLI auditor (15 unit tests) for migrating Unitree G1, Go2, R1, H2, and As2 RL policies to Isaac Lab 3.0 and verifying ONNX and deploy.yaml contracts
+* [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) | Zero-dependency Rust neuro-symbolic safety constraint verifier and QUBO benchmark harness with a C ABI (`cdylib`) and ROS 2 Twist guard example
 
 ## Podcasts
 * [The Robot Report](https://www.therobotreport.com/category/podcast/) | By Steve Crowe, Mike Oitzman, and Eugene Demaitre
