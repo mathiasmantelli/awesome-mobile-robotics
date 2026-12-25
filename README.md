@@ -221,6 +221,7 @@ My personal list of important content related to Mobile Robotics and AI. Feel fr
 * [embodied.guide](https://embodied.guide) **| An independent catalogue of humanoids, quadrupeds, mobile manipulators, robot arms, hands and robot AI models. Every spec links to its primary source and check date**
 * [RoadData.AI ROS 2 Sample Bag](https://huggingface.co/datasets/roaddata-ai/ros2-sample-delancey-essex) **| A real New York City drive as a ROS 2 (Robot Operating System 2) bag in MCAP: camera, inertial measurement unit (IMU), satellite position (GPS), odometry, transforms and detected road users as standard messages**
 * [DTS Robotics Safety Index](https://digitaltwinsecurity.ai/robotics-safety-index/) **| An independent benchmark of publicly available robot controllers: seven published walking controllers for the Unitree G1, each given the same errand 900 times in MuJoCo, with the results files to download**
+* [OpenPlaceRules](https://openplacerules.org) **| An open registry of place rules for robots, drones, camera glasses and recording, with 900+ entries mostly linked to official sources, plus a static JSON API and an MCP server for agents. Data ODbL 1.0**
 
 ## Softwares and Libraries
 * [Foxglove](https://foxglove.dev/) - Visualization and debugging platform for robotics data, including ROS bags and live topics
