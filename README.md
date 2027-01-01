@@ -596,5 +596,6 @@ My personal list of important content related to Mobile Robotics and AI. Feel fr
 * [Seona](https://seona.usestyle.ai/) **| AI assistant, specially designed to help businesses like yours optimize their SEO**
 * [LookForBot](https://lookforbot.com) **| Spanish-language humanoid robot directory with configuration details, manufacturers and source links.**
 * [Entropy Robot](https://entropyrobot.com) **| French-language humanoid robot directory with configuration details, manufacturers and source links.**
+* [Global Robot Index](https://globalrobotindex.com/en/robots?utm_source=awesome-mobile-robotics&utm_medium=referral&utm_campaign=robot_resources&utm_content=misc) **| English and Chinese catalogue of robots and components, including mobile robots, quadrupeds and lidars, with a source link for each specification.**
 * [MechWiki](https://mechwiki.com/en/calc) **| 81 bilingual engineering calculators, free online GB/T 4460 planar mechanism degree-of-freedom canvas, standard-part and equipment encyclopedia**
 
